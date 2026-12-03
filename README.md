@@ -8,13 +8,9 @@ Proje Java ile yazılmıştır. PCA, özdeğer hesabı, grafik çizimi ve AOP ka
 
 | Ad Soyad | Öğrenci No |
 |----------|------------|
-| Ad Soyad 1 | 0000000000 |
-| Ad Soyad 2 | 0000000000 |
-| Ad Soyad 3 | 0000000000 |
-
-## Proje Tanıtım Videosu
-
-[YouTube bağlantısı](https://www.youtube.com/)
+| Burhan Yolcu | 1250505053 |
+| Suphi Reşkilo |5250505047  |
+| Barış Güler | 1250505801 |
 
 ## İçindekiler
 
