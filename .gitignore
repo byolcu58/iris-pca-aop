@@ -1,0 +1,18 @@
+# Derleme çıktıları
+target/
+out/
+bin/
+*.class
+
+# Program çalışınca oluşan dosyalar
+logs/
+cikti/
+
+# IDE dosyaları
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+.DS_Store
